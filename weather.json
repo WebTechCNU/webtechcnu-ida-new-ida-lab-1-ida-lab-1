@@ -1,0 +1,14 @@
+{
+  "daily": [
+    {
+      "date": "2024-08-19",
+      "temp": 25,
+      "condition": "sunny"
+    },
+    {
+      "date": "2024-08-20",
+      "temp": 22,
+      "condition": "cloudy"
+    }
+  ]
+}
